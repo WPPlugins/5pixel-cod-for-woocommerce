@@ -1,0 +1,2035 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Dobierka pre WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://5pixel.sk\n"
+"POT-Creation-Date: 2026-12-04 16:22+0000\n"
+"PO-Revision-Date: 2026-12-04 16:22+0000\n"
+"Last-Translator: 5pixel <info@5pixel.sk>\n"
+"Language-Team: 5pixel\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: 5pixel-cod-for-woocommerce\n"
+
+#: 5pixel-cod-for-woocommerce.php:71
+msgid "5pixel COD for WooCommerce needs the WooCommerce plugin. Install and activate WooCommerce."
+msgstr ""
+
+#: includes/class-px5-hub.php:150
+msgid "5pixel plugins"
+msgstr ""
+
+#: includes/class-px5-hub.php:151
+msgid "Overview"
+msgstr ""
+
+#: includes/class-px5-hub.php:189 includes/class-px5-hub.php:190 includes/class-px5-hub.php:452
+msgid "All plugins"
+msgstr ""
+
+#: includes/class-px5-hub.php:283
+msgid "Lifetime"
+msgstr ""
+
+#. translators: %s: expiry date
+#: includes/class-px5-hub.php:286
+#, php-format
+msgid "Active until %s"
+msgstr ""
+
+#: includes/class-px5-hub.php:288
+msgid "Active"
+msgstr ""
+
+#: includes/class-px5-hub.php:291
+msgid "No license"
+msgstr ""
+
+#: includes/class-px5-hub.php:322
+msgid "Help"
+msgstr ""
+
+#: includes/class-px5-hub.php:323
+msgid "Documentation"
+msgstr ""
+
+#: includes/class-px5-hub.php:324
+msgid "Support"
+msgstr ""
+
+#: includes/class-px5-hub.php:338
+msgid "Settings sections"
+msgstr ""
+
+#: includes/class-px5-hub.php:370
+msgid "License:"
+msgstr ""
+
+#: includes/class-px5-hub.php:372
+msgid "Buy a license"
+msgstr ""
+
+#: includes/class-px5-hub.php:377
+msgid "Made by 5pixel.sk"
+msgstr ""
+
+#: includes/class-px5-hub.php:392
+msgid "Plugins"
+msgstr ""
+
+#: includes/class-px5-hub.php:399
+msgid "Installed 5pixel plugins on this website."
+msgstr ""
+
+#: includes/class-px5-hub.php:402
+msgid "Paid plugins"
+msgstr ""
+
+#: includes/class-px5-hub.php:403
+msgid "Free plugins"
+msgstr ""
+
+#: includes/class-px5-hub.php:419 includes/class-wdob-admin.php:1256
+msgid "Version"
+msgstr ""
+
+#: includes/class-px5-hub.php:426
+msgid "License"
+msgstr ""
+
+#: includes/class-px5-hub.php:431
+msgid "Free"
+msgstr ""
+
+#: includes/class-px5-hub.php:435 includes/class-wdob-plugin.php:133 assets/js/block-info.js:32
+msgid "Settings"
+msgstr ""
+
+#: includes/class-px5-hub.php:438
+msgid "Plugin page"
+msgstr ""
+
+#: includes/class-px5-hub.php:443
+msgid "Rate on WordPress.org"
+msgstr ""
+
+#: includes/class-wdob-admin.php:43 includes/class-wdob-admin.php:510 includes/class-wdob-admin.php:536 includes/class-wdob-admin.php:1254 includes/class-wdob-plugin.php:100 includes/class-wdob-privacy.php:38
+msgid "5pixel COD for WooCommerce"
+msgstr ""
+
+#: includes/class-wdob-admin.php:44 includes/class-wdob-admin.php:862 includes/class-wdob-admin.php:1165 includes/class-wdob-history.php:442 includes/class-wdob-privacy.php:32 includes/class-wdob-product.php:101
+msgid "Cash on delivery"
+msgstr ""
+
+#: includes/class-wdob-admin.php:59
+msgid "Fees and rules for cash on delivery"
+msgstr ""
+
+#: includes/class-wdob-admin.php:76
+msgid "Fees, restrictions and protection"
+msgstr ""
+
+#: includes/class-wdob-admin.php:77
+msgid "Fees for each shipping method, rules when cash on delivery is hidden, e-mail verification and protection against uncollected parcels are set in the plugin 5pixel COD for WooCommerce."
+msgstr ""
+
+#: includes/class-wdob-admin.php:78
+msgid "Set up cash on delivery rules"
+msgstr ""
+
+#: includes/class-wdob-admin.php:151
+msgid "General"
+msgstr ""
+
+#: includes/class-wdob-admin.php:152 includes/class-wdob-admin.php:1165
+msgid "Fees"
+msgstr ""
+
+#: includes/class-wdob-admin.php:153
+msgid "Restrictions"
+msgstr ""
+
+#: includes/class-wdob-admin.php:154 includes/class-wdob-admin.php:913
+msgid "E-mail verification"
+msgstr ""
+
+#: includes/class-wdob-admin.php:155
+msgid "Protection"
+msgstr ""
+
+#: includes/class-wdob-admin.php:156 includes/class-wdob-admin.php:982
+msgid "Decision log"
+msgstr ""
+
+#: includes/class-wdob-admin.php:157
+msgid "Statistics"
+msgstr ""
+
+#: includes/class-wdob-admin.php:158
+msgid "Tools"
+msgstr ""
+
+#: includes/class-wdob-admin.php:159
+msgid "About"
+msgstr ""
+
+#: includes/class-wdob-admin.php:258
+msgid "Standard"
+msgstr ""
+
+#. translators: %s: with tax / without tax
+#: includes/class-wdob-admin.php:275 includes/class-wdob-admin.php:752 includes/class-wdob-admin.php:828
+msgid "with tax"
+msgstr ""
+
+#. translators: %s: with tax / without tax
+#: includes/class-wdob-admin.php:276 includes/class-wdob-admin.php:752 includes/class-wdob-admin.php:828
+msgid "without tax"
+msgstr ""
+
+#: includes/class-wdob-admin.php:277 includes/class-wdob-admin.php:826
+msgid "not taxed"
+msgstr ""
+
+#. translators: %s: shipping method type
+#: includes/class-wdob-admin.php:315
+#, php-format
+msgid "Any \"%s\""
+msgstr ""
+
+#: includes/class-wdob-admin.php:334
+msgid "Guest (not logged in)"
+msgstr ""
+
+#: includes/class-wdob-admin.php:383 includes/class-wdob-admin.php:417 includes/class-wdob-history.php:528
+msgid "You are not allowed to do this."
+msgstr ""
+
+#. translators: %d: number of settings
+#: includes/class-wdob-admin.php:442
+#, php-format
+msgid "Imported %d settings."
+msgstr ""
+
+#: includes/class-wdob-admin.php:444
+msgid "The file does not contain settings of this plugin."
+msgstr ""
+
+#. translators: 1: number of restriction rules, 2: number of fee rules
+#: includes/class-wdob-admin.php:453
+#, php-format
+msgid "Imported from Smart COD: %1$d restriction rules and %2$d fee rules. Check them and keep Smart COD deactivated."
+msgstr ""
+
+#: includes/class-wdob-admin.php:455
+msgid "No Smart COD settings were found."
+msgstr ""
+
+#: includes/class-wdob-admin.php:469
+msgid "Settings were reset to defaults."
+msgstr ""
+
+#. translators: %d: number of orders
+#: includes/class-wdob-admin.php:475
+#, php-format
+msgid "History recounted from %d order."
+msgid_plural "History recounted from %d orders."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wdob-admin.php:480
+msgid "Delivery history was deleted."
+msgstr ""
+
+#: includes/class-wdob-admin.php:485
+msgid "Decision log was deleted."
+msgstr ""
+
+#: includes/class-wdob-admin.php:510
+msgid "We found settings of Smart COD for WooCommerce. You can import its fees and restrictions as rules."
+msgstr ""
+
+#: includes/class-wdob-admin.php:515 includes/class-wdob-admin.php:1204 includes/class-wdob-admin.php:1206
+msgid "Import from Smart COD"
+msgstr ""
+
+#: includes/class-wdob-admin.php:516
+msgid "Not now"
+msgstr ""
+
+#: includes/class-wdob-admin.php:549
+msgid "Settings are saved."
+msgstr ""
+
+#. translators: %s: link to WooCommerce payments
+#: includes/class-wdob-admin.php:560
+#, php-format
+msgid "Cash on delivery is turned off in WooCommerce. Turn it on in %s, otherwise these rules have no effect."
+msgstr ""
+
+#. translators: %s: link to WooCommerce payments
+#: includes/class-wdob-admin.php:561
+msgid "WooCommerce → Settings → Payments"
+msgstr ""
+
+#: includes/class-wdob-admin.php:572 includes/class-wdob-admin.php:1239
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-wdob-admin.php:714
+msgid "No rules yet."
+msgstr ""
+
+#: includes/class-wdob-admin.php:715
+msgid "Add rule"
+msgstr ""
+
+#: includes/class-wdob-admin.php:716
+msgid "The rules editor needs JavaScript."
+msgstr ""
+
+#: includes/class-wdob-admin.php:730
+msgid "Cash on delivery rules"
+msgstr ""
+
+#: includes/class-wdob-admin.php:730
+msgid "The plugin extends the WooCommerce \"Cash on delivery\" payment method. Its name, description and order status stay in WooCommerce settings."
+msgstr ""
+
+#: includes/class-wdob-admin.php:731
+msgid "Apply rules"
+msgstr ""
+
+#: includes/class-wdob-admin.php:731
+msgid "Off = cash on delivery works as in plain WooCommerce."
+msgstr ""
+
+#: includes/class-wdob-admin.php:735
+msgid "When cash on delivery is not allowed"
+msgstr ""
+
+#: includes/class-wdob-admin.php:737
+msgid "Hide it"
+msgstr ""
+
+#: includes/class-wdob-admin.php:738
+msgid "Hide it and show the reason under the payment methods"
+msgstr ""
+
+#: includes/class-wdob-admin.php:741
+msgid "General reason"
+msgstr ""
+
+#: includes/class-wdob-admin.php:741
+msgid "Used when the rule has no own message. Empty = default text."
+msgstr ""
+
+#: includes/class-wdob-admin.php:741 includes/class-wdob-admin.php:967 includes/class-wdob-engine.php:74
+msgid "Cash on delivery is not available for this order. Please choose another payment method."
+msgstr ""
+
+#: includes/class-wdob-admin.php:744
+msgid "Fee display and calculation"
+msgstr ""
+
+#: includes/class-wdob-admin.php:744
+msgid "Applies to all fee rules."
+msgstr ""
+
+#: includes/class-wdob-admin.php:745
+msgid "Show the fee next to the payment name"
+msgstr ""
+
+#: includes/class-wdob-admin.php:745
+msgid "For example \"Cash on delivery (+1.50 €)\" in the classic checkout. The block checkout shows the fee in the order summary."
+msgstr ""
+
+#: includes/class-wdob-admin.php:749
+msgid "Entered fees are"
+msgstr ""
+
+#. translators: %s: with tax / without tax
+#: includes/class-wdob-admin.php:752
+#, php-format
+msgid "Like product prices in WooCommerce (now %s)"
+msgstr ""
+
+#. translators: %s: with tax / without tax
+#: includes/class-wdob-admin.php:753
+msgid "Including tax"
+msgstr ""
+
+#. translators: %s: with tax / without tax
+#: includes/class-wdob-admin.php:754
+msgid "Excluding tax"
+msgstr ""
+
+#: includes/class-wdob-admin.php:756
+msgid "Applies to every amount in the plugin: the shipping table, fee rules, minimum, maximum and extra amounts. Next to each amount you see whether it is with or without tax."
+msgstr ""
+
+#: includes/class-wdob-admin.php:761
+msgid "Round the fee up to"
+msgstr ""
+
+#: includes/class-wdob-admin.php:763
+msgid "Do not round"
+msgstr ""
+
+#: includes/class-wdob-admin.php:771
+msgid "Useful for percentage fees."
+msgstr ""
+
+#: includes/class-wdob-admin.php:773
+msgid "Convert amounts to other currencies"
+msgstr ""
+
+#: includes/class-wdob-admin.php:773
+msgid "With a multi-currency plugin, amounts without their own value for the currency are converted by its rate."
+msgstr ""
+
+#: includes/class-wdob-admin.php:785
+msgid "Fee rules"
+msgstr ""
+
+#: includes/class-wdob-admin.php:785
+msgid "Rules are checked from the top. The first rule whose conditions all match sets the fee; fees are not added up. A rule without conditions applies to every order, put it last."
+msgstr ""
+
+#: includes/class-wdob-admin.php:787
+msgid "Example: \"Free from 100 €\" (Cart amount from 100, fee 0) above \"General fee\" (no conditions, 1.50)."
+msgstr ""
+
+#: includes/class-wdob-admin.php:803
+msgid "off"
+msgstr ""
+
+#: includes/class-wdob-admin.php:838
+msgid "Taxes are off in WooCommerce, the customer pays exactly the entered amount."
+msgstr ""
+
+#: includes/class-wdob-admin.php:841
+msgid "Enter amounts with tax, the customer pays exactly this amount. Change it on the General tab (Entered fees are)."
+msgstr ""
+
+#: includes/class-wdob-admin.php:842
+msgid "Enter amounts without tax, tax is added at checkout. Change it on the General tab (Entered fees are)."
+msgstr ""
+
+#: includes/class-wdob-admin.php:853
+msgid "Cash on delivery by shipping method"
+msgstr ""
+
+#: includes/class-wdob-admin.php:853
+msgid "For each shipping method choose whether cash on delivery is offered and how much it costs. An empty fee = the fee rules below decide."
+msgstr ""
+
+#: includes/class-wdob-admin.php:855
+msgid "There are no shipping methods in WooCommerce → Settings → Shipping yet."
+msgstr ""
+
+#: includes/class-wdob-admin.php:860 includes/class-wdob-conditions.php:75 includes/class-wdob-import.php:142
+msgid "Shipping zone"
+msgstr ""
+
+#: includes/class-wdob-admin.php:861 includes/class-wdob-conditions.php:74 includes/class-wdob-import.php:164
+msgid "Shipping method"
+msgstr ""
+
+#. translators: 1: currency, 2: with tax / without tax / not taxed
+#: includes/class-wdob-admin.php:864
+#, php-format
+msgid "Fee (%1$s, %2$s)"
+msgstr ""
+
+#. translators: %s: shipping method
+#: includes/class-wdob-admin.php:874
+#, php-format
+msgid "Cash on delivery for %s"
+msgstr ""
+
+#: includes/class-wdob-admin.php:875
+msgid "by rules"
+msgstr ""
+
+#. translators: %s: shipping method
+#: includes/class-wdob-admin.php:875
+#, php-format
+msgid "Fee for %s"
+msgstr ""
+
+#: includes/class-wdob-admin.php:880
+msgid "No fee from"
+msgstr ""
+
+#: includes/class-wdob-admin.php:880
+msgid "Products with tax, in the store currency. Applies to the fees in this table. Empty = always charge."
+msgstr ""
+
+#: includes/class-wdob-admin.php:881
+msgid "Fee in orders created by the shop"
+msgstr ""
+
+#: includes/class-wdob-admin.php:881
+msgid "In the order editor, the button \"Recalculate\" adds, updates or removes the cash on delivery fee by these rules. A fee you added by hand stays."
+msgstr ""
+
+#: includes/class-wdob-admin.php:882
+msgid "Subtract discounts added as fees"
+msgstr ""
+
+#: includes/class-wdob-admin.php:882
+msgid "Coupons are always subtracted. Turn on when a loyalty or reward plugin gives its discount as a negative fee, so the limit counts the price the customer really pays."
+msgstr ""
+
+#: includes/class-wdob-admin.php:883 assets/js/admin.js:294
+msgid "Name in the order"
+msgstr ""
+
+#: includes/class-wdob-admin.php:883 includes/class-wdob-engine.php:311 assets/js/admin.js:294
+msgid "Cash on delivery fee"
+msgstr ""
+
+#: includes/class-wdob-admin.php:884 assets/js/admin.js:298
+msgid "Taxable"
+msgstr ""
+
+#: includes/class-wdob-admin.php:884
+msgid "Standard tax class. Whether the amounts include tax is set on the General tab."
+msgstr ""
+
+#: includes/class-wdob-admin.php:894
+msgid "Restriction rules"
+msgstr ""
+
+#: includes/class-wdob-admin.php:894
+msgid "When all conditions of a rule match, cash on delivery is hidden. For alternatives (or) create more rules. The first matching rule gives the message."
+msgstr ""
+
+#: includes/class-wdob-admin.php:896
+msgid "Tip: WooCommerce itself can limit cash on delivery to shipping methods (WooCommerce → Payments → Cash on delivery). Both work together."
+msgstr ""
+
+#: includes/class-wdob-admin.php:900
+msgid "Products without cash on delivery"
+msgstr ""
+
+#: includes/class-wdob-admin.php:900
+msgid "In the product edit (Product data → General) tick \"Without cash on delivery\". It also works in the bulk edit of products. When such a product is in the cart, cash on delivery is hidden."
+msgstr ""
+
+#. translators: %d: number of products
+#: includes/class-wdob-admin.php:902
+#, php-format
+msgid "Cash on delivery is off for %d product."
+msgid_plural "Cash on delivery is off for %d products."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wdob-admin.php:903 includes/class-wdob-admin.php:967 assets/js/admin.js:253
+msgid "Message for the customer"
+msgstr ""
+
+#: includes/class-wdob-admin.php:903 assets/js/admin.js:253
+msgid "Shown when \"show the reason\" is on (General tab)."
+msgstr ""
+
+#: includes/class-wdob-admin.php:903 includes/class-wdob-engine.php:88
+msgid "Cash on delivery is not available for some products in your cart. Please choose another payment method."
+msgstr ""
+
+#: includes/class-wdob-admin.php:913
+msgid "Before a cash on delivery order the customer enters a code sent to their e-mail. It filters out fake addresses and orders by mistake. Customers do not need an account."
+msgstr ""
+
+#: includes/class-wdob-admin.php:914
+msgid "Verify e-mails"
+msgstr ""
+
+#: includes/class-wdob-admin.php:914
+msgid "Only when a rule below matches. The delivery history can ask for verification on its own."
+msgstr ""
+
+#: includes/class-wdob-admin.php:915
+msgid "Code is valid for"
+msgstr ""
+
+#: includes/class-wdob-admin.php:915
+msgid "minutes"
+msgstr ""
+
+#: includes/class-wdob-admin.php:916
+msgid "Remember a verified e-mail for"
+msgstr ""
+
+#: includes/class-wdob-admin.php:916
+msgid "0 = verify on every order."
+msgstr ""
+
+#: includes/class-wdob-admin.php:916 includes/class-wdob-admin.php:984
+msgid "days"
+msgstr ""
+
+#: includes/class-wdob-admin.php:920
+msgid "Where to remember it"
+msgstr ""
+
+#: includes/class-wdob-admin.php:922
+msgid "In the browser, and in the account of a logged-in customer (recommended)"
+msgstr ""
+
+#: includes/class-wdob-admin.php:923
+msgid "Only in the browser where the customer confirmed it"
+msgstr ""
+
+#: includes/class-wdob-admin.php:924
+msgid "For the e-mail on any device"
+msgstr ""
+
+#: includes/class-wdob-admin.php:926
+msgid "\"For the e-mail\" is the most convenient, but anyone who types a confirmed e-mail of someone else skips the code. In the browser the confirmation is kept in a cookie signed by your website, without the e-mail."
+msgstr ""
+
+#: includes/class-wdob-admin.php:930
+msgid "When to verify"
+msgstr ""
+
+#: includes/class-wdob-admin.php:930
+msgid "Verification is required when any of these rules matches. A rule without conditions = always."
+msgstr ""
+
+#: includes/class-wdob-admin.php:942 includes/class-wdob-admin.php:1094 includes/class-wdob-conditions.php:60 includes/class-wdob-notify.php:58
+msgid "Delivery history"
+msgstr ""
+
+#: includes/class-wdob-admin.php:942
+msgid "The plugin counts collected and uncollected cash on delivery orders of each customer in your store (by e-mail, phone and delivery address, stored only as a hash). Nothing is sent outside your website."
+msgstr ""
+
+#: includes/class-wdob-admin.php:943
+msgid "Keep delivery history"
+msgstr ""
+
+#: includes/class-wdob-admin.php:944
+msgid "Uncollected orders have status"
+msgstr ""
+
+#: includes/class-wdob-admin.php:944
+msgid "The plugin adds the status \"Uncollected COD\". Mark returned parcels with it, also in bulk in the order list."
+msgstr ""
+
+#: includes/class-wdob-admin.php:945
+msgid "Collected orders have status"
+msgstr ""
+
+#: includes/class-wdob-admin.php:946
+msgid "Return stock of uncollected parcels"
+msgstr ""
+
+#: includes/class-wdob-admin.php:946
+msgid "When the order gets the status \"Uncollected COD\", the products go back in stock, like with a cancelled order."
+msgstr ""
+
+#: includes/class-wdob-admin.php:947
+msgid "Change to \"Uncollected COD\" automatically from"
+msgstr ""
+
+#: includes/class-wdob-admin.php:947
+msgid "Statuses your carrier plugin sets for a returned parcel (e.g. \"Returned\"). Cash on delivery orders in such a status change to \"Uncollected COD\" by themselves. Empty = mark them yourself."
+msgstr ""
+
+#: includes/class-wdob-admin.php:948
+msgid "Recognise the customer by the delivery address too"
+msgstr ""
+
+#: includes/class-wdob-admin.php:948
+msgid "Street with the house number and the postcode, stored as a hash. Catches a customer who orders again with a new e-mail and phone. Members of one household share the history."
+msgstr ""
+
+#: includes/class-wdob-admin.php:949
+msgid "Act after uncollected parcels"
+msgstr ""
+
+#: includes/class-wdob-admin.php:949
+msgid "0 = only count, do nothing."
+msgstr ""
+
+#: includes/class-wdob-admin.php:953
+msgid "Action"
+msgstr ""
+
+#: includes/class-wdob-admin.php:955
+msgid "Hide cash on delivery"
+msgstr ""
+
+#: includes/class-wdob-admin.php:956
+msgid "Verify the e-mail"
+msgstr ""
+
+#: includes/class-wdob-admin.php:959
+msgid "Exception: success rate at least"
+msgstr ""
+
+#: includes/class-wdob-admin.php:959
+msgid "A customer who collected at least this share of parcels is not affected. Empty = no exception."
+msgstr ""
+
+#: includes/class-wdob-admin.php:960
+msgid "Exception: collected in a row at least"
+msgstr ""
+
+#: includes/class-wdob-admin.php:960
+msgid "Number of collected parcels since the last uncollected one."
+msgstr ""
+
+#: includes/class-wdob-admin.php:963 includes/class-wdob-admin.php:1091 includes/class-wdob-notify.php:58
+msgid "Block list"
+msgstr ""
+
+#: includes/class-wdob-admin.php:963
+msgid "Cash on delivery is never offered to these customers."
+msgstr ""
+
+#: includes/class-wdob-admin.php:964
+msgid "E-mails"
+msgstr ""
+
+#: includes/class-wdob-admin.php:964
+msgid "One per line, *@domain.com for a whole domain."
+msgstr ""
+
+#: includes/class-wdob-admin.php:965
+msgid "Phones"
+msgstr ""
+
+#: includes/class-wdob-admin.php:965
+msgid "One per line, the last 9 digits are compared."
+msgstr ""
+
+#: includes/class-wdob-admin.php:966
+msgid "Postcodes"
+msgstr ""
+
+#: includes/class-wdob-admin.php:966
+msgid "One per line, ranges 81101...83199 and wildcard * work."
+msgstr ""
+
+#: includes/class-wdob-admin.php:967
+msgid "Used for the block list and the delivery history. Keep it neutral."
+msgstr ""
+
+#: includes/class-wdob-admin.php:970
+msgid "E-mail to the shop"
+msgstr ""
+
+#: includes/class-wdob-admin.php:970
+msgid "When a customer from the block list or with bad delivery history tries to order with cash on delivery. At most one e-mail an hour per customer."
+msgstr ""
+
+#: includes/class-wdob-admin.php:971
+msgid "Send an e-mail"
+msgstr ""
+
+#: includes/class-wdob-admin.php:972
+msgid "Send to"
+msgstr ""
+
+#: includes/class-wdob-admin.php:972
+msgid "Separate more addresses with commas. Empty = the website administrator e-mail."
+msgstr ""
+
+#: includes/class-wdob-admin.php:982
+msgid "Which rule or check decided about cash on delivery. Records without personal data, deleted automatically."
+msgstr ""
+
+#: includes/class-wdob-admin.php:983
+msgid "Log decisions"
+msgstr ""
+
+#: includes/class-wdob-admin.php:984
+msgid "Keep for"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1002
+msgid "Latest decisions"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1005
+msgid "All"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1006 includes/class-wdob-admin.php:1030
+msgid "Not allowed"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1007 includes/class-wdob-admin.php:1030
+msgid "Allowed"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1013
+msgid "Show all checks"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1013
+msgid "Only orders"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1016
+msgid "No records yet."
+msgstr ""
+
+#: includes/class-wdob-admin.php:1019
+msgid "Time"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1019
+msgid "Order"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1019
+msgid "Result"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1019
+msgid "Decided by"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1019 includes/class-wdob-import.php:234
+msgid "Fee"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1019
+msgid "Details"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1030
+msgid "verify e-mail"
+msgstr ""
+
+#. translators: %s: amount
+#: includes/class-wdob-admin.php:1042
+#, php-format
+msgid "total %s"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1045
+msgid "payment retry"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1048
+msgid "e-mail verified"
+msgstr ""
+
+#. translators: %d: rule number
+#: includes/class-wdob-admin.php:1075 assets/js/admin.js:395
+#, php-format
+msgid "Rule %d"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1088
+msgid "No restriction"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1097
+msgid "Shipping method without cash on delivery"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1100
+msgid "Product without cash on delivery"
+msgstr ""
+
+#. translators: %s: rule name
+#: includes/class-wdob-admin.php:1105
+#, php-format
+msgid "Rule: %s"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1125
+msgid "Cash on delivery in numbers"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1125
+msgid "From the orders of your store. Pending and failed orders are not counted."
+msgstr ""
+
+#: includes/class-wdob-admin.php:1132 includes/class-wdob-admin.php:1165
+msgid "Orders"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1134
+msgid "Cash on delivery orders"
+msgstr ""
+
+#. translators: %s: percentage
+#: includes/class-wdob-admin.php:1137
+#, php-format
+msgid "%s of all orders"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1140 includes/class-wdob-conditions.php:152 includes/class-wdob-privacy.php:138
+msgid "Uncollected parcels"
+msgstr ""
+
+#. translators: 1: collected parcels, 2: uncollected parcels
+#: includes/class-wdob-admin.php:1143
+#, php-format
+msgid "%1$d collected, %2$d uncollected"
+msgstr ""
+
+#. translators: 1: collected parcels, 2: uncollected parcels
+#: includes/class-wdob-admin.php:1145
+msgid "Cash on delivery fees"
+msgstr ""
+
+#. translators: 1: collected parcels, 2: uncollected parcels
+#: includes/class-wdob-admin.php:1145
+msgid "without uncollected, cancelled and refunded orders"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1146
+msgid "Value of cash on delivery orders"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1146
+msgid "with tax and shipping"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1148
+msgid "Not allowed at checkout"
+msgstr ""
+
+#. translators: %d: days
+#: includes/class-wdob-admin.php:1151
+#, php-format
+msgid "attempts to order with cash on delivery, from the decision log (kept %d days)"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1163
+msgid "By month"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1163
+msgid "Last 12 months. Uncollected share = uncollected of all finished cash on delivery orders (collected + uncollected)."
+msgstr ""
+
+#: includes/class-wdob-admin.php:1165
+msgid "Month"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1165
+msgid "Share"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1165
+msgid "Collected"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1165
+msgid "Uncollected"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1165
+msgid "Uncollected share"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1185
+msgid "Collected and uncollected orders follow the statuses on the Protection tab. Numbers are refreshed every 10 minutes."
+msgstr ""
+
+#: includes/class-wdob-admin.php:1204
+msgid "Converts the fee and restrictions of Smart COD for WooCommerce into rules of this plugin. Existing rules stay, imported ones are added at the end."
+msgstr ""
+
+#: includes/class-wdob-admin.php:1208
+msgid "No Smart COD settings were found on this website."
+msgstr ""
+
+#: includes/class-wdob-admin.php:1212
+msgid "Export and import"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1212
+msgid "Move the settings to another website as a JSON file."
+msgstr ""
+
+#: includes/class-wdob-admin.php:1214
+msgid "Download settings"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1219
+msgid "Settings file"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1220
+msgid "Or paste the JSON"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1221
+msgid "Import settings"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1224
+msgid "Delivery history and log"
+msgstr ""
+
+#. translators: %d: number of customers
+#: includes/class-wdob-admin.php:1226
+#, php-format
+msgid "The history knows %d customer."
+msgid_plural "The history knows %d customers."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wdob-admin.php:1228
+msgid "Recount history from orders"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1229
+msgid "Delete history"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1229
+msgid "Delete the whole delivery history? This cannot be undone."
+msgstr ""
+
+#: includes/class-wdob-admin.php:1230
+msgid "Delete log"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1230
+msgid "Delete the whole decision log?"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1237
+msgid "Uninstall"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1238
+msgid "Delete data when the plugin is deleted"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1238
+msgid "Settings, delivery history, log and the \"Without cash on delivery\" mark of products. Orders and their fees stay."
+msgstr ""
+
+#: includes/class-wdob-admin.php:1243
+msgid "Reset"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1244
+msgid "Reset all settings"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1244
+msgid "Reset all settings and rules to defaults?"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1254
+msgid "Free plugin by 5pixel for cash on delivery in WooCommerce."
+msgstr ""
+
+#: includes/class-wdob-admin.php:1257
+msgid "Checkout"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1257
+msgid "Classic and block checkout, order-pay page"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1258
+msgid "Shortcode"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1259
+msgid "Block and widget"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1259
+msgid "\"Cash on delivery info\" in Gutenberg and Elementor"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1260
+msgid "Works with"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1261
+msgid "Privacy"
+msgstr ""
+
+#: includes/class-wdob-admin.php:1261
+msgid "No data leaves your website. E-mails and phones in the history are stored only as hashes."
+msgstr ""
+
+#. translators: 1: fee name, 2: amount
+#: includes/class-wdob-blocks.php:87
+#, php-format
+msgid "%1$s: %2$s"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:32
+msgid "is one of"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:33
+msgid "is not one of"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:34
+msgid "is"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:35
+msgid "at least one cart item"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:36
+msgid "every cart item"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:37
+msgid "no cart item"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:38
+msgid "not every cart item"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:39
+msgid "is between"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:40
+msgid "is not between"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:41
+msgid "at least one item is between"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:42
+msgid "every item is between"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:54
+msgid "Delivery address"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:55
+msgid "Shipping"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:56
+msgid "Customer"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:57
+msgid "Products"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:58
+msgid "Cart"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:59
+msgid "Other"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:64
+msgid "yes"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:65
+msgid "no"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:69 includes/class-wdob-import.php:97
+msgid "Country"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:70 includes/class-wdob-import.php:107
+msgid "State / region"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:71 includes/class-wdob-import.php:122
+msgid "Postcode"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:71
+msgid "One per line. Ranges with three dots (81101...83199), wildcard * (9*). Spaces are ignored."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:72 includes/class-wdob-import.php:132
+msgid "City"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:72
+msgid "One per line. Letter case and accents are ignored."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:73
+msgid "Different billing address"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:73
+msgid "The billing address differs from the delivery address (street, city, postcode or country)."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:78
+msgid "Customer type"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:82
+msgid "guest"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:83
+msgid "logged in"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:86 includes/class-wdob-import.php:199
+msgid "User role"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:87
+msgid "Customer account"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:88 includes/class-wdob-privacy.php:130
+msgid "E-mail"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:88
+msgid "One per line. Use *@domain.com for a whole domain."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:89 includes/class-wdob-privacy.php:130
+msgid "Phone"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:89
+msgid "One per line. The last 9 digits are compared, so +421 905 123 456 and 0905 123 456 match."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:90
+msgid "Company purchase"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:90
+msgid "Company name or company ID is filled in."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:91
+msgid "Invoice requested"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:92
+msgid "Previous orders of the customer"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:92
+msgid "Paid orders (processing, completed) of the customer account, or of the e-mail for guests. Example: 0 to 0 = first purchase."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:93
+msgid "Customer's open COD orders"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:93
+msgid "Cash on delivery orders not finished yet (pending payment, on hold, processing). Example: from 2 = the customer already waits for two parcels."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:94
+msgid "Total spent by the customer"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:94
+msgid "Sum of paid orders minus refunds, in the store currency."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:95 includes/class-wdob-import.php:174
+msgid "Product"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:95
+msgid "A parent product includes all its variations."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:96 includes/class-wdob-import.php:175
+msgid "Product category"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:96
+msgid "Subcategories are included."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:97
+msgid "Product tag"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:98 includes/class-wdob-import.php:176
+msgid "Shipping class"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:99
+msgid "SKU"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:99
+msgid "One per line. A variation matches its own or its parent SKU."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:102
+msgid "Product kind"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:106
+msgid "Virtual"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:107
+msgid "Downloadable"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:108
+msgid "Subscription"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:109
+msgid "Booking (LatePoint and others)"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:110
+msgid "Gift voucher"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:111
+msgid "On backorder"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:112
+msgid "On sale"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:117
+msgid "Cart amount"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:121 assets/js/admin.js:257
+msgid "products after discounts, without tax"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:122 assets/js/admin.js:257
+msgid "products with tax"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:123 assets/js/admin.js:257
+msgid "products and shipping, without tax"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:124 assets/js/admin.js:257
+msgid "products and shipping with tax"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:126
+msgid "Amounts in the store currency, other currencies are converted. Empty field = no limit, both limits are inclusive."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:128
+msgid "Number of items"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:129
+msgid "Total weight"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:130
+msgid "Weight of one product"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:131
+msgid "Stock quantity of a product"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:131
+msgid "Only products with stock management."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:132
+msgid "Coupon"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:132
+msgid "One code per line, * = any coupon. \"At least one\" = one of the codes is applied, \"every\" = all of them are applied."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:133
+msgid "Currency"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:136
+msgid "Day of the week"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:140
+msgid "Monday"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:141
+msgid "Tuesday"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:142
+msgid "Wednesday"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:143
+msgid "Thursday"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:144
+msgid "Friday"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:145
+msgid "Saturday"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:146
+msgid "Sunday"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:149
+msgid "Date"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:149
+msgid "Website time zone, both days are included. Empty field = no limit."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:150
+msgid "Time of day"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:150
+msgid "Website time zone, e.g. 22:00 to 06:00."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:151
+msgid "Payment of an existing order"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:151
+msgid "The customer pays an order again, e.g. after a failed card payment."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:152
+msgid "Number of uncollected cash on delivery orders of this e-mail or phone in your store."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:153 includes/class-wdob-privacy.php:134
+msgid "Collected parcels"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:157
+msgid "Language"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:160
+msgid "Product brand"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:160
+msgid "Sub-brands are included."
+msgstr ""
+
+#: includes/class-wdob-conditions.php:163
+msgid "Vendor (Dokan, WCFM)"
+msgstr ""
+
+#: includes/class-wdob-conditions.php:166
+msgid "Wholesale group (Woo Veľkoobchod)"
+msgstr ""
+
+#: includes/class-wdob-elementor-widget.php:26 assets/js/block-info.js:18 assets/js/block-info.js:54
+msgid "Cash on delivery info"
+msgstr ""
+
+#: includes/class-wdob-elementor-widget.php:56
+msgid "Content"
+msgstr ""
+
+#: includes/class-wdob-elementor-widget.php:61 assets/js/block-info.js:34
+msgid "Product ID"
+msgstr ""
+
+#: includes/class-wdob-elementor-widget.php:64 assets/js/block-info.js:35
+msgid "Empty = current product, outside a product page the cart."
+msgstr ""
+
+#: includes/class-wdob-elementor-widget.php:70 assets/js/block-info.js:41
+msgid "Show"
+msgstr ""
+
+#: includes/class-wdob-elementor-widget.php:74 assets/js/block-info.js:44
+msgid "Availability and fee"
+msgstr ""
+
+#: includes/class-wdob-elementor-widget.php:75 assets/js/block-info.js:45
+msgid "Fee only"
+msgstr ""
+
+#: includes/class-wdob-elementor-widget.php:76 assets/js/block-info.js:46
+msgid "Availability only"
+msgstr ""
+
+#. translators: 1: payment method name, 2: fee amount
+#: includes/class-wdob-gateway.php:134
+#, php-format
+msgid "%1$s (+%2$s)"
+msgstr ""
+
+#: includes/class-wdob-gateway.php:217
+msgid "To pay cash on delivery, confirm your e-mail address with the code we send you."
+msgstr ""
+
+#: includes/class-wdob-gateway.php:239 assets/js/blocks.js:105
+msgid "Sending…"
+msgstr ""
+
+#: includes/class-wdob-gateway.php:240 includes/class-wdob-verify.php:245
+msgid "We have sent the code to your e-mail. It is valid for a few minutes."
+msgstr ""
+
+#: includes/class-wdob-gateway.php:241 assets/js/blocks.js:118
+msgid "Checking…"
+msgstr ""
+
+#: includes/class-wdob-gateway.php:242 assets/js/blocks.js:108 assets/js/blocks.js:111 assets/js/blocks.js:121 assets/js/blocks.js:127
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-wdob-gateway.php:243 assets/js/blocks.js:100
+msgid "Fill in your e-mail address first."
+msgstr ""
+
+#: includes/class-wdob-history.php:53 includes/class-wdob-history.php:74 includes/class-wdob-history.php:78
+msgctxt "Order status"
+msgid "Uncollected COD"
+msgstr ""
+
+#. translators: %s: number of orders
+#: includes/class-wdob-history.php:59
+#, php-format
+msgid "Uncollected COD <span class=\"count\">(%s)</span>"
+msgid_plural "Uncollected COD <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wdob-history.php:100
+msgid "Mark as uncollected COD"
+msgstr ""
+
+#: includes/class-wdob-history.php:111 includes/class-wdob-history.php:188
+msgid "The customer did not collect the cash on delivery parcel."
+msgstr ""
+
+#: includes/class-wdob-history.php:120
+msgid "Change status to uncollected COD"
+msgstr ""
+
+#. translators: %s: order status
+#: includes/class-wdob-history.php:174
+#, php-format
+msgid "The parcel came back (status %s), changed to uncollected COD."
+msgstr ""
+
+#. translators: 1: collected parcels, 2: uncollected parcels
+#: includes/class-wdob-history.php:461
+#, php-format
+msgid "Customer history: %1$d collected, %2$d uncollected."
+msgstr ""
+
+#: includes/class-wdob-history.php:466
+msgid "No e-mail or phone, no history."
+msgstr ""
+
+#. translators: %s: amount
+#: includes/class-wdob-history.php:472
+#, php-format
+msgid "COD fee: %s"
+msgstr ""
+
+#: includes/class-wdob-history.php:493
+msgid "The customer is on the block list."
+msgstr ""
+
+#: includes/class-wdob-history.php:494
+msgid "Remove from block list"
+msgstr ""
+
+#: includes/class-wdob-history.php:496
+msgid "Blocked by a domain or postcode in the block list."
+msgstr ""
+
+#: includes/class-wdob-history.php:498
+msgid "Add the e-mail and phone of this customer to the block list?"
+msgstr ""
+
+#: includes/class-wdob-history.php:498
+msgid "Add to block list"
+msgstr ""
+
+#: includes/class-wdob-history.php:501
+msgid "Reset the delivery history of this customer to zero?"
+msgstr ""
+
+#: includes/class-wdob-history.php:501
+msgid "Reset history"
+msgstr ""
+
+#: includes/class-wdob-history.php:533
+msgid "The order does not exist."
+msgstr ""
+
+#: includes/class-wdob-history.php:575
+msgid "Customer added to the cash on delivery block list."
+msgstr ""
+
+#: includes/class-wdob-history.php:575
+msgid "Customer removed from the cash on delivery block list."
+msgstr ""
+
+#: includes/class-wdob-history.php:578
+msgid "Cash on delivery history of the customer was reset."
+msgstr ""
+
+#: includes/class-wdob-import.php:214
+msgid "Local pickup"
+msgstr ""
+
+#: includes/class-wdob-info.php:68
+msgid "Cash on delivery is not available for this product."
+msgstr ""
+
+#. translators: %s: fee
+#: includes/class-wdob-info.php:74
+#, php-format
+msgid "Cash on delivery available, fee %s."
+msgstr ""
+
+#: includes/class-wdob-info.php:77
+msgid "Cash on delivery without a fee."
+msgstr ""
+
+#: includes/class-wdob-info.php:79
+msgid "Cash on delivery available without a fee."
+msgstr ""
+
+#: includes/class-wdob-info.php:83
+msgid "Cash on delivery available."
+msgstr ""
+
+#: includes/class-wdob-install.php:45
+msgid "Subscriptions, vouchers and downloads"
+msgstr ""
+
+#. translators: %s: website name
+#: includes/class-wdob-notify.php:56
+#, php-format
+msgid "[%s] Blocked customer tried to pay cash on delivery"
+msgstr ""
+
+#: includes/class-wdob-notify.php:60
+msgid "A customer tried to order with cash on delivery, but the plugin did not allow it."
+msgstr ""
+
+#. translators: %s: reason
+#: includes/class-wdob-notify.php:63
+#, php-format
+msgid "Reason: %s"
+msgstr ""
+
+#. translators: %s: e-mail
+#: includes/class-wdob-notify.php:65
+#, php-format
+msgid "E-mail: %s"
+msgstr ""
+
+#. translators: %s: phone
+#: includes/class-wdob-notify.php:67
+#, php-format
+msgid "Phone: %s"
+msgstr ""
+
+#. translators: %s: postcode, city and country
+#: includes/class-wdob-notify.php:69
+#, php-format
+msgid "Delivery: %s"
+msgstr ""
+
+#. translators: %s: amount
+#: includes/class-wdob-notify.php:71
+#, php-format
+msgid "Order value: %s"
+msgstr ""
+
+#. translators: 1: collected parcels, 2: uncollected parcels
+#: includes/class-wdob-notify.php:77
+#, php-format
+msgid "History: %1$d collected, %2$d uncollected."
+msgstr ""
+
+#. translators: %s: link
+#: includes/class-wdob-notify.php:83
+#, php-format
+msgid "Order: %s"
+msgstr ""
+
+#: includes/class-wdob-notify.php:86
+msgid "The customer could choose another payment method. You can change the block list in the plugin settings:"
+msgstr ""
+
+#: includes/class-wdob-plugin.php:102
+msgid "Fees, restrictions, e-mail verification and protection for cash on delivery."
+msgstr ""
+
+#: includes/class-wdob-plugin.php:118
+msgid "Free (WordPress.org)"
+msgstr ""
+
+#: includes/class-wdob-privacy.php:33
+msgid "Adjust the text to the functions you use (delivery history, e-mail verification, decision log)."
+msgstr ""
+
+#: includes/class-wdob-privacy.php:34
+msgid "Suggested text:"
+msgstr ""
+
+#: includes/class-wdob-privacy.php:35
+msgid "When you choose cash on delivery, we check whether we can offer it for your order. For this we keep the number of collected and uncollected cash on delivery parcels linked to your e-mail address and phone number. They are stored only in a pseudonymised form (a hash), on our website, and are not passed to anyone. The legal basis is our legitimate interest in preventing uncollected parcels."
+msgstr ""
+
+#: includes/class-wdob-privacy.php:36
+msgid "If we ask you to confirm your e-mail address with a code, we remember the confirmation for a limited time. The record of checkout checks contains no e-mail addresses or phone numbers and is deleted automatically after a few days."
+msgstr ""
+
+#: includes/class-wdob-privacy.php:37
+msgid "You can ask us for a copy or the deletion of this data."
+msgstr ""
+
+#: includes/class-wdob-privacy.php:48 includes/class-wdob-privacy.php:61 includes/class-wdob-privacy.php:150
+msgid "Cash on delivery history"
+msgstr ""
+
+#: includes/class-wdob-privacy.php:144
+msgid "E-mail confirmed until"
+msgstr ""
+
+#: includes/class-wdob-privacy.php:188
+msgid "The e-mail is on the cash on delivery block list. It was kept to prevent uncollected parcels; remove it in the plugin settings if it should be deleted too."
+msgstr ""
+
+#: includes/class-wdob-product.php:66 includes/class-wdob-product.php:105
+msgid "Without cash on delivery"
+msgstr ""
+
+#: includes/class-wdob-product.php:67
+msgid "Cash on delivery is not offered when this product is in the cart."
+msgstr ""
+
+#: includes/class-wdob-product.php:104
+msgid "— No change —"
+msgstr ""
+
+#: includes/class-wdob-product.php:106
+msgid "Allow cash on delivery"
+msgstr ""
+
+#: includes/class-wdob-stats.php:30
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/class-wdob-stats.php:31
+msgid "This month"
+msgstr ""
+
+#: includes/class-wdob-stats.php:32
+msgid "Last month"
+msgstr ""
+
+#: includes/class-wdob-stats.php:33
+msgid "This year"
+msgstr ""
+
+#: includes/class-wdob-stats.php:34
+msgid "Last 12 months"
+msgstr ""
+
+#: includes/class-wdob-verify.php:175 includes/class-wdob-verify.php:261
+msgid "Your e-mail address is confirmed."
+msgstr ""
+
+#: includes/class-wdob-verify.php:181 assets/js/blocks.js:132
+msgid "To pay cash on delivery, confirm your e-mail address. We will send you a code."
+msgstr ""
+
+#: includes/class-wdob-verify.php:182 assets/js/blocks.js:134
+msgid "Send code"
+msgstr ""
+
+#: includes/class-wdob-verify.php:183 assets/js/blocks.js:137
+msgid "Code from the e-mail"
+msgstr ""
+
+#: includes/class-wdob-verify.php:185 assets/js/blocks.js:149
+msgid "Confirm"
+msgstr ""
+
+#: includes/class-wdob-verify.php:198
+msgid "Enter a valid e-mail address."
+msgstr ""
+
+#: includes/class-wdob-verify.php:205
+msgid "Your cart is empty."
+msgstr ""
+
+#: includes/class-wdob-verify.php:211
+msgid "This order does not need a code."
+msgstr ""
+
+#: includes/class-wdob-verify.php:216
+msgid "Wait a minute before asking for a new code."
+msgstr ""
+
+#: includes/class-wdob-verify.php:224
+msgid "Too many codes. Try again later or choose another payment method."
+msgstr ""
+
+#: includes/class-wdob-verify.php:243
+msgid "The e-mail could not be sent. Choose another payment method or contact us."
+msgstr ""
+
+#: includes/class-wdob-verify.php:256
+msgid "Enter the code from the e-mail."
+msgstr ""
+
+#: includes/class-wdob-verify.php:259
+msgid "The code is not valid or has expired."
+msgstr ""
+
+#. translators: %s: website name
+#: includes/class-wdob-verify.php:310
+#, php-format
+msgid "Your code for cash on delivery – %s"
+msgstr ""
+
+#: includes/class-wdob-verify.php:311
+msgid "Confirm your e-mail"
+msgstr ""
+
+#: includes/class-wdob-verify.php:312
+msgid "Enter this code at checkout to pay cash on delivery:"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/class-wdob-verify.php:315
+#, php-format
+msgid "The code is valid for %d minute."
+msgid_plural "The code is valid for %d minutes."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wdob-verify.php:316
+msgid "If you did not ask for it, ignore this e-mail."
+msgstr ""
+
+#: assets/js/admin.js:106
+msgid "Condition"
+msgstr ""
+
+#: assets/js/admin.js:178
+msgid "from"
+msgstr ""
+
+#: assets/js/admin.js:178
+msgid "From"
+msgstr ""
+
+#: assets/js/admin.js:179
+msgid "to"
+msgstr ""
+
+#: assets/js/admin.js:179
+msgid "To"
+msgstr ""
+
+#: assets/js/admin.js:187 assets/js/admin.js:308
+msgid "Amount"
+msgstr ""
+
+#: assets/js/admin.js:204
+#, php-format
+msgid "Condition \"%s\" needs a plugin that is not active."
+msgstr ""
+
+#: assets/js/admin.js:205 assets/js/admin.js:228 assets/js/admin.js:228
+msgid "Remove condition"
+msgstr ""
+
+#: assets/js/admin.js:213
+msgid "Operator"
+msgstr ""
+
+#: assets/js/admin.js:253
+msgid "Empty = general reason"
+msgstr ""
+
+#: assets/js/admin.js:256
+msgid "Fixed amount"
+msgstr ""
+
+#: assets/js/admin.js:256
+msgid "Percentage"
+msgstr ""
+
+#: assets/js/admin.js:256
+msgid "Fixed + percentage"
+msgstr ""
+
+#: assets/js/admin.js:261
+msgid "Fee type"
+msgstr ""
+
+#: assets/js/admin.js:263
+#, php-format
+msgid "Percentage (%)"
+msgstr ""
+
+#: assets/js/admin.js:264
+msgid "Percentage of"
+msgstr ""
+
+#: assets/js/admin.js:272
+msgid "nothing"
+msgstr ""
+
+#: assets/js/admin.js:272
+#, php-format
+msgid "for every started %s"
+msgstr ""
+
+#: assets/js/admin.js:272
+msgid "for every item"
+msgstr ""
+
+#: assets/js/admin.js:275
+msgid "Add extra"
+msgstr ""
+
+#: assets/js/admin.js:277
+msgid "Count only over"
+msgstr ""
+
+#: assets/js/admin.js:277
+msgid "E.g. 5 = extra amount only for the weight or items over 5."
+msgstr ""
+
+#: assets/js/admin.js:287
+msgid "converted"
+msgstr ""
+
+#: assets/js/admin.js:289
+msgid "Fixed amount in other currencies. Empty = converted from the store currency."
+msgstr ""
+
+#: assets/js/admin.js:299
+msgid "Tax class"
+msgstr ""
+
+#: assets/js/admin.js:308
+msgid "Minimum fee"
+msgstr ""
+
+#: assets/js/admin.js:308
+msgid "Maximum fee"
+msgstr ""
+
+#: assets/js/admin.js:308
+msgid "Extra amount"
+msgstr ""
+
+#: assets/js/admin.js:309
+#, php-format
+msgid "Amount in %s"
+msgstr ""
+
+#: assets/js/admin.js:311
+#, php-format
+msgid "%1$s (%2$s, %3$s)"
+msgstr ""
+
+#: assets/js/admin.js:391
+msgid "Rule is active"
+msgstr ""
+
+#: assets/js/admin.js:395
+msgid "Rule name"
+msgstr ""
+
+#: assets/js/admin.js:413 assets/js/admin.js:413
+msgid "Move up"
+msgstr ""
+
+#: assets/js/admin.js:414 assets/js/admin.js:414
+msgid "Move down"
+msgstr ""
+
+#: assets/js/admin.js:415 assets/js/admin.js:415
+msgid "Duplicate"
+msgstr ""
+
+#: assets/js/admin.js:418
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#: assets/js/admin.js:422 assets/js/admin.js:422
+msgid "Delete rule"
+msgstr ""
+
+#: assets/js/admin.js:423
+msgid "Delete this rule?"
+msgstr ""
+
+#: assets/js/admin.js:433
+msgid "No conditions – the rule applies to every order."
+msgstr ""
+
+#: assets/js/admin.js:437
+msgid "and"
+msgstr ""
+
+#: assets/js/admin.js:441
+msgid "Add condition"
+msgstr ""
+
+#: assets/js/admin.js:449
+msgid "Conditions"
+msgstr ""
+
+#: assets/js/admin.js:452
+msgid "Then hide cash on delivery"
+msgstr ""
+
+#: assets/js/admin.js:452
+msgid "Then"
+msgstr ""
+
+#: assets/js/block-info.js:19
+msgid "Shows whether cash on delivery is available and its fee."
+msgstr ""
+
+#: assets/js/block-info.js:53
+msgid "Cash on delivery info (shown on the website)."
+msgstr ""
+

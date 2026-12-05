@@ -1,0 +1,10 @@
+<wpml-config>
+	<admin-texts>
+		<key name="wdob_settings">
+			<key name="reason_text" />
+			<key name="block_message" />
+			<key name="product_message" />
+			<key name="ship_label" />
+		</key>
+	</admin-texts>
+</wpml-config>

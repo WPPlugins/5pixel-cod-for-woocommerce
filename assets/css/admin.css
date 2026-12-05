@@ -1,0 +1,73 @@
+/* 5pixel COD for WooCommerce – rules editor and tables (scoped to .px5). */
+
+.px5 .wdob-rules__list { display: flex; flex-direction: column; gap: 14px; margin: 16px 0; }
+.px5 .wdob-rule { background: var(--px5-paper); border: 1px solid var(--px5-line); }
+.px5 .wdob-rule.is-off { opacity: .6; }
+.px5 .wdob-rule__head { display: flex; align-items: center; gap: 12px; padding: 10px 12px; background: #fff; border-bottom: 1px solid var(--px5-line); }
+.px5 .wdob-rule__num { display: inline-flex; align-items: center; justify-content: center; min-width: 26px; height: 26px; background: var(--px5-ink); color: #fff; font-size: 12px; clip-path: polygon(0 0, calc(100% - 5px) 0, 100% 5px, 100% 100%, 0 100%); }
+.px5 .wdob-rule__name { flex: 1; max-width: none; font-weight: 700; }
+.px5 .wdob-rule__tools { display: flex; gap: 4px; }
+.px5 .wdob-rule__body { padding: 14px 16px 6px; }
+.px5 .wdob-rule__sub { margin: 4px 0 10px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--px5-muted); }
+.px5 .wdob-rule__conds { display: flex; flex-direction: column; gap: 6px; }
+.px5 .wdob-rule__fields { padding-bottom: 8px; }
+
+.px5 .wdob-c { position: relative; display: grid; grid-template-columns: minmax(220px, 300px) 1fr 32px; gap: 10px; align-items: start; padding: 10px; background: #fff; border: 1px solid var(--px5-line); }
+.px5 .wdob-c--unknown { grid-template-columns: 1fr 32px; color: var(--px5-muted); }
+.px5 .wdob-c__head { display: flex; flex-direction: column; gap: 6px; }
+.px5 .wdob-c__value { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.px5 .wdob-c__value .px5-input { max-width: none; }
+.px5 .wdob-c__value textarea.px5-input { min-height: 64px; }
+.px5 .wdob-and { align-self: flex-start; margin: 0 0 0 10px; padding: 1px 8px; font-family: var(--px5-mono); font-size: 11px; text-transform: uppercase; color: var(--px5-brand-hover); background: var(--px5-brand-soft); }
+.px5 .wdob-range { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.px5 .wdob-range .px5-input--short { width: 130px; }
+
+.px5 .wdob-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px 16px; margin-bottom: 12px; }
+.px5 .wdob-f { display: flex; flex-direction: column; gap: 4px; }
+.px5 .wdob-f[hidden] { display: none; }
+.px5 .wdob-f__label { font-weight: 700; font-size: 13px; color: var(--px5-ink); }
+
+.px5 .wdob-icon { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; padding: 0; border: 1px solid var(--px5-line); background: #fff; color: var(--px5-ink); font-size: 16px; line-height: 1; cursor: pointer; border-radius: 4px; }
+.px5 .wdob-icon:hover:not(:disabled) { border-color: var(--px5-ink); }
+.px5 .wdob-icon:disabled { opacity: .35; cursor: default; }
+.px5 .wdob-icon--danger, .px5 .wdob-c__remove { color: var(--px5-brand-hover); }
+.px5 .wdob-add-cond { min-height: 32px; padding: 4px 12px; font-size: 13px; }
+
+/* selectWoo inside .px5 */
+.px5 .select2-container .select2-selection--multiple, .px5 .select2-container .select2-selection--single { min-height: 38px; border: 1px solid var(--px5-line); border-radius: 0; }
+.px5 .select2-container--focus .select2-selection--multiple, .px5 .select2-container--open .select2-selection { border-color: var(--px5-brand); box-shadow: var(--px5-focus); }
+.px5 .select2-container .select2-selection__choice { border-radius: 0; background: var(--px5-paper-2); border-color: var(--px5-line); }
+.px5 select.wdob-multi { min-height: 90px; height: auto; }
+
+/* Log */
+.px5 .wdob-filter { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 0 0 12px; }
+.px5 .wdob-filter .is-active { font-weight: 700; text-decoration-thickness: 3px; }
+.px5 .wdob-table-wrap { overflow-x: auto; }
+.px5 .wdob-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.px5 .wdob-table th { text-align: left; padding: 8px 10px; border-bottom: 2px solid var(--px5-line); color: var(--px5-muted); font-weight: 700; white-space: nowrap; }
+.px5 .wdob-table td { padding: 8px 10px; border-bottom: 1px solid var(--px5-line); vertical-align: top; color: var(--px5-ink); }
+.px5 .wdob-yes { color: #1e7e3c; font-weight: 700; }
+.px5 .wdob-no { color: #a83c22; font-weight: 700; }
+.px5 .wdob-details { color: var(--px5-body); }
+.px5 .wdob-pages { margin: 12px 0 0; display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* Statistics */
+.px5 .wdob-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+.px5 .wdob-tile { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; background: var(--px5-paper); border: 1px solid var(--px5-line); }
+.px5 .wdob-tile__label { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--px5-muted); }
+.px5 .wdob-tile__value { font-size: 24px; line-height: 1.2; color: var(--px5-ink); }
+.px5 .wdob-tile__note { font-size: 12px; color: var(--px5-body); }
+
+/* Tools */
+.px5 .wdob-inline { display: inline-block; margin: 0; }
+.px5 .wdob-import { margin-top: 16px; }
+.px5 .wdob-import textarea { max-width: 100%; }
+
+@media (max-width: 782px) {
+	.px5 .wdob-c { grid-template-columns: 1fr; }
+	.px5 .wdob-c__remove { position: absolute; top: 8px; right: 8px; }
+	.px5 .wdob-c__head { padding-right: 40px; }
+	.px5 .wdob-rule__head { flex-wrap: wrap; }
+	.px5 .wdob-rule__name { flex-basis: 100%; order: 3; }
+	.px5 .wdob-rule__tools { margin-left: auto; }
+}

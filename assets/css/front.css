@@ -1,0 +1,16 @@
+/* 5pixel COD for WooCommerce – checkout (inherits the theme look). */
+
+.wdob-verify { margin: 12px 0 0; padding: 12px 14px; border: 1px solid rgba(0, 0, 0, .12); background: rgba(0, 0, 0, .02); }
+.wdob-verify p { margin: 0 0 8px; }
+.wdob-verify__row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.wdob-verify__row label { flex-basis: 100%; font-weight: 600; }
+.wdob-verify__code { width: 9em; max-width: 100%; letter-spacing: .2em; font-size: 1.1em; }
+.wdob-verify__msg { min-height: 1.2em; margin: 0; font-size: .92em; }
+.wdob-verify__msg.is-error { color: #b32d2e; }
+.wdob-verify--block { margin-top: 16px; }
+.wdob-verified { margin: 8px 0 0; color: #1e7e3c; font-weight: 600; }
+.wdob-verified::before { content: "✓ "; }
+.wdob-notice { margin-bottom: 1em; }
+.wdob-info { margin: .5em 0; font-size: .95em; }
+.wdob-info--on::before { content: "✓ "; color: #1e7e3c; }
+.wdob-info--off { opacity: .8; }
